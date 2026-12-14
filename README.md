@@ -3,7 +3,7 @@
   <img src="assets/katalis-flame-ink-64.png" width="36" height="36" alt="Katalis">
 </picture>
 
-## Francisco García Cervantes
+## Francisco Cervantes
 
 Applied AI and solutions engineer in Mexico City. I build and run the systems behind a company's commercial operation (CRM, publishing, messaging, email and payments), with AI where it pays off. Founder of Katalis.
 
